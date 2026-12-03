@@ -10,10 +10,8 @@
 ### 📦 Projects
 
 <p>
-  <a href="https://github.com/muirbil/flan"><img src="./profile/pin-flan.svg" width="49%" align="top" /></a>
-  <a href="https://github.com/muirbil/Komimi"><img src="./profile/pin-komimi.svg" width="49%" align="top" /></a>
-  <a href="https://github.com/muirbil/channeling-overhaul"><img src="./profile/pin-channeling-overhaul.svg" width="49%" align="top" /></a>
-  <a href="https://github.com/muirbil/flan-packages"><img src="./profile/pin-flan-packages.svg" width="49%" align="top" /></a>
+  <a href="https://github.com/muirbil/channeling-overhaul"><img src="profile/pin-channeling-overhaul.svg" width="49%" /></a>
+  <a href="https://github.com/muirbil/Komimi"><img src="profile/pin-komimi.svg" width="49%" /></a>
 </p>
 
 ### 📊 Stats
